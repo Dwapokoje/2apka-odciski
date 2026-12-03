@@ -1,0 +1,4 @@
+data: 2026-12-02
+ogniwo: 08e3fa9eed6304fedd5a61c8c581f89674eba3d977b06fff4a7db1771f210f12
+poprzednie: 27f17a0c2cb1a599445df6918b58339997c9d03356157e3dbafa4e6efc84a1bb
+liczba ogniw: 17
