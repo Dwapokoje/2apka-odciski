@@ -1,0 +1,4 @@
+data: 2027-01-01
+ogniwo: bea1d3166b68388c2c0421aa13489641aa767f36571e8503c5b15c4e7629f4bd
+poprzednie: 18003105bd0d27ce8da831d4d91a4f4b7cfb1df055f8ebc6f0eab01760dacacd
+liczba ogniw: 47
